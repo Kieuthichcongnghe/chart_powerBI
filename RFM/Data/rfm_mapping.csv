@@ -1,0 +1,126 @@
+﻿r_score;f_score;m_score;RFM_score;Segments
+3;1;4;314;Big spender
+3;1;5;315;Big spender
+3;2;4;324;Big spender
+3;2;5;325;Big spender
+3;3;4;334;Big spender
+3;3;5;335;Big spender
+4;1;4;414;Big spender
+4;1;5;415;Big spender
+4;2;4;424;Big spender
+4;2;5;425;Big spender
+4;3;4;434;Big spender
+4;3;5;435;Big spender
+5;1;4;514;Big spender
+5;1;5;515;Big spender
+5;2;4;524;Big spender
+5;2;5;525;Big spender
+5;3;4;534;Big spender
+5;3;5;535;Big spender
+5;5;5;555;Champion
+3;1;1;311;Cold Leads
+1;1;4;114;Losing Big spenders
+1;1;5;115;Losing Big spenders
+1;2;4;124;Losing Big spenders
+1;2;5;125;Losing Big spenders
+1;3;4;134;Losing Big spenders
+1;3;5;135;Losing Big spenders
+2;1;4;214;Losing Big spenders
+2;1;5;215;Losing Big spenders
+2;2;4;224;Losing Big spenders
+2;2;5;225;Losing Big spenders
+2;3;4;234;Losing Big spenders
+2;3;5;235;Losing Big spenders
+1;4;1;141;Losing Loyal Customers
+1;4;2;142;Losing Loyal Customers
+1;4;3;143;Losing Loyal Customers
+1;4;4;144;Losing Loyal Customers
+1;4;5;145;Losing Loyal Customers
+1;5;1;151;Losing Loyal Customers
+1;5;2;152;Losing Loyal Customers
+1;5;3;153;Losing Loyal Customers
+1;5;4;154;Losing Loyal Customers
+1;5;5;155;Losing Loyal Customers
+2;4;1;241;Losing Loyal Customers
+2;4;2;242;Losing Loyal Customers
+2;4;3;243;Losing Loyal Customers
+2;4;4;244;Losing Loyal Customers
+2;4;5;245;Losing Loyal Customers
+2;5;1;251;Losing Loyal Customers
+2;5;2;252;Losing Loyal Customers
+2;5;3;253;Losing Loyal Customers
+2;5;4;254;Losing Loyal Customers
+2;5;5;255;Losing Loyal Customers
+3;4;1;341;Loyal Customer
+3;4;2;342;Loyal Customer
+3;4;3;343;Loyal Customer
+3;4;4;344;Loyal Customer
+3;4;5;345;Loyal Customer
+3;5;1;351;Loyal Customer
+3;5;2;352;Loyal Customer
+3;5;3;353;Loyal Customer
+3;5;4;354;Loyal Customer
+3;5;5;355;Loyal Customer
+4;4;1;441;Loyal Customer
+4;4;2;442;Loyal Customer
+4;4;3;443;Loyal Customer
+4;4;4;444;Loyal Customer
+4;4;5;445;Loyal Customer
+4;5;1;451;Loyal Customer
+4;5;2;452;Loyal Customer
+4;5;3;453;Loyal Customer
+4;5;4;454;Loyal Customer
+4;5;5;455;Loyal Customer
+5;4;1;541;Loyal Customer
+5;4;2;542;Loyal Customer
+5;4;3;543;Loyal Customer
+5;4;4;544;Loyal Customer
+5;4;5;545;Loyal Customer
+5;5;1;551;Loyal Customer
+5;5;2;552;Loyal Customer
+5;5;3;553;Loyal Customer
+5;5;4;554;Loyal Customer
+1;1;1;111;Lost
+1;1;2;112;Lost
+1;1;3;113;Need Attention
+1;2;1;121;Lost
+1;2;2;122;Lost
+1;2;3;123;Need Attention
+1;3;1;131;Need Attention
+1;3;2;132;Need Attention
+1;3;3;133;Sleeper
+2;1;1;211;Lost
+2;1;2;212;Lost
+2;1;3;213;Need Attention
+2;2;1;221;Lost
+2;2;2;222;Lost
+2;2;3;223;Need Attention
+2;3;1;231;Need Attention
+2;3;2;232;Need Attention
+2;3;3;233;Sleeper
+3;1;2;312;Need Attention
+3;1;3;313;Need Attention
+3;2;1;321;Need Attention
+3;2;2;322;Need Attention
+3;2;3;323;Need Attention
+3;3;1;331;Need Attention
+3;3;2;332;Need Attention
+3;3;3;333;Need Attention
+4;1;1;411;Warm leads
+4;1;2;412;New Customers
+4;1;3;413;New Customers
+4;2;1;421;New Customers
+4;3;1;431;New Customers
+5;1;1;511;New Customers
+5;1;2;512;New Customers
+5;1;3;513;New Customers
+5;2;1;521;New Customers
+5;3;1;531;New Customers
+4;2;2;422;Promising
+4;2;3;423;Promising
+4;3;2;432;Promising
+4;3;3;433;Promising
+5;2;2;522;Promising
+5;2;3;523;Promising
+5;3;2;532;Promising
+5;3;3;533;Promising
